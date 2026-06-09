@@ -1,0 +1,27 @@
+# Claude Code local settings
+.claude/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node / Vite
+calendar-tip/node_modules/
+calendar-tip/dist/
+calendar-tip/.vite/
+
+# Rust / Tauri
+calendar-tip/src-tauri/target/
+calendar-tip/src-tauri/gen/
+
+# Build output
+calendar-tip/src-tauri/target/release/bundle/
+
+# Env
+.env
+.env.local
