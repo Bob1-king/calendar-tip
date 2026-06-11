@@ -55,6 +55,6 @@ jobs:
           tagName: ${{ github.ref_name }}
           releaseName: 'CalendarTip ${{ github.ref_name }}'
           releaseBody: 'See assets below to download.'
-          releaseDraft: true
+          releaseDraft: false
           prerelease: false
           args: ${{ matrix.args }}
